@@ -9,10 +9,9 @@ import { useTranslation } from "react-i18next";
 import { useState } from "react";
 
 const LikedPosts = () => {
-  const { likedPosts } = useAppContext();
   const { data, error, loading } = useFetch("https://dummyjson.com/posts");
+  const { likedPosts } = useAppContext();
   const { t } = useTranslation();
-
   const [searchTerm, setSearchTerm] = useState("");
 
   const filteredPosts = likedPosts.filter((post) =>

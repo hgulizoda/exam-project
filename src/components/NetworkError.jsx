@@ -9,7 +9,7 @@ const NetworkError = () => {
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        height: "28vh",
+        height: "29vh",
         justifyContent: "center",
       }}
     >
